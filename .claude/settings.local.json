@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(Get-Content \"$env:USERPROFILE\\\\.docker\\\\daemon.json\" -ErrorAction SilentlyContinue; if \\(-not $?\\) { Write-Output \"daemon.json 不存在\" })",
+      "PowerShell(Get-Content \"$env:USERPROFILE\\\\.docker\\\\daemon.json\" -Raw)"
+    ]
+  }
+}

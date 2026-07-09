@@ -1,0 +1,13 @@
+version: '3.8'
+
+services:
+  hallucination-detector:
+    build: .
+    container_name: hallucination-detector-app
+    environment:
+      # 在这里配置你的 API 密钥和基础 URL
+      - API_KEY=sk-a4d%%%%%%c31d45%%%%%0c18d2f81cf04
+      - BASE_URL=https://api.deepseek.com/v1
+    volumes:
+      # 将本地目录挂载到容器，方便直接查看输出结果或修改数据
+      - .:/app
